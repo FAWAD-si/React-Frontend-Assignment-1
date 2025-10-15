@@ -31,16 +31,18 @@ const services = [
 
 export default function Services() {
   return (
-    <section className="p-10 text-center bg-gray-50 min-h-screen">
-      <h2 className="text-4xl font-bold text-blue-600 mb-10">Our Services</h2>
-      <div className="grid md:grid-cols-3 gap-8">
+    <section className="py-16 px-8 bg-gradient-to-b from-blue-50 to-white text-center min-h-screen">
+      <h2 className="text-4xl md:text-5xl font-extrabold text-blue-950 mb-6">
+        Our Services
+      </h2>
+      <p className="text-gray-600 max-w-2xl mx-auto mb-12 text-base md:text-lg">
+        At AceIT, we’re committed to providing cutting-edge solutions that make
+        test preparation smarter, faster, and more effective.
+      </p>
+
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
         {services.map((s, index) => (
-          <ServiceCard
-            key={index}
-            title={s.title}
-            desc={s.desc}
-            Icon={s.icon}
-          />
+          <ServiceCard key={index} title={s.title} desc={s.desc} Icon={s.icon} />
         ))}
       </div>
     </section>

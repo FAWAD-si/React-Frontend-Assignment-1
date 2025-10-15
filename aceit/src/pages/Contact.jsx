@@ -1,33 +1,56 @@
 export default function Contact() {
   return (
-    <section className="p-10 bg-white text-center min-h-screen">
-      <h2 className="text-4xl font-bold text-blue-600 mb-6">Contact Us</h2>
-      <p className="text-gray-600 mb-8">
-        Have questions or feedback? We'd love to hear from you!
-      </p>
+    <section className="bg-gradient-to-b from-blue-50 to-white text-center py-20 px-8">
+      <div className="max-w-4xl mx-auto">
+        <h2 className="text-5xl font-extrabold text-blue-950 mb-6">Contact Us</h2>
 
-      <form className="max-w-md mx-auto space-y-4">
-        <input
-          type="text"
-          placeholder="Your Name"
-          className="w-full border border-gray-300 rounded-lg p-2"
-        />
-        <input
-          type="email"
-          placeholder="Your Email"
-          className="w-full border border-gray-300 rounded-lg p-2"
-        />
-        <textarea
-          placeholder="Your Message"
-          className="w-full border border-gray-300 rounded-lg p-2 h-24"
-        ></textarea>
-        <button
-          type="submit"
-          className="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700"
-        >
-          Send Message
-        </button>
-      </form>
+        <p className="text-lg text-gray-700 leading-relaxed mb-10">
+          Have questions, feedback, or collaboration ideas? We’d love to hear from you!
+          Whether you’re a student, admin, or partner, your input helps us improve and grow.
+        </p>
+
+        <div className="grid md:grid-cols-2 gap-8 mt-10">
+          <div className="bg-white p-6 rounded-2xl shadow-md hover:shadow-lg hover:scale-105 transition duration-300 flex flex-col justify-center">
+            <h3 className="text-xl font-semibold text-blue-950 mb-3">Get in Touch</h3>
+            <p className="text-gray-600">
+              Reach out to our support team for any platform-related queries, 
+              feature requests, or assistance with your account.  
+              We respond within 24 hours on working days.
+            </p>
+            <div className="mt-5 text-gray-700">
+              <p><strong>Email:</strong> support@aceit.com</p>
+              <p><strong>Phone:</strong> +92 300 1234567</p>
+              <p><strong>Location:</strong> Islamabad, Pakistan</p>
+            </div>
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl shadow-md hover:shadow-lg hover:scale-105 transition duration-300">
+            <h3 className="text-xl font-semibold text-blue-950 mb-4">Send a Message</h3>
+            <form className="space-y-4">
+              <input
+                type="text"
+                placeholder="Your Name"
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-600"
+              />
+              <input
+                type="email"
+                placeholder="Your Email"
+                className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-600"
+              />
+              <textarea
+                placeholder="Your Message"
+                className="w-full border border-gray-300 rounded-lg p-3 h-28 resize-none focus:outline-none focus:ring-2 focus:ring-blue-600"
+              ></textarea>
+              <button
+                type="submit"
+                className="w-full bg-blue-950 text-white py-3 rounded-lg font-semibold hover:bg-blue-800 transition duration-300"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
